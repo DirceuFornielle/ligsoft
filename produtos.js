@@ -4,7 +4,6 @@
     sigla: "LSC",
     nome: "LigSoft System Cleaner",
     versao: "v1.1.0",
-    categoria: "Otimização & Windows",
     status: "Gratuito",
     tamanho: "3,27 MB",
     descricao: "Limpeza profunda de arquivos temporários, cache do Windows Update, memória RAM, otimização de rede/ping e limpeza segura do Registro com ponto de restauração.",
@@ -21,7 +20,6 @@
     sigla: "ETS2",
     nome: "LigSoft ETS2 Save & Map Studio",
     versao: "v1.0.0",
-    categoria: "Utilitários para Jogos",
     status: "Gratuito",
     tamanho: "4,01 MB",
     descricao: "Gerenciador de perfis, edição de XP e dinheiro, identificação automática de mapas e mods em backups e ativação rápida da Câmera Zero.",
@@ -31,6 +29,22 @@
       "Backup automático (.bak) de todos os arquivos editados"
     ],
     arquivoDownload: "downloads/Instalar_LigSoft_ETS2_Studio_v1.0.0.exe",
+    disponivel: true
+  },
+  {
+    id: "lbs",
+    sigla: "LBS",
+    nome: "LigSoft Backup Sync",
+    versao: "v1.0.0",
+    status: "Gratuito",
+    tamanho: "3,31 MB",
+    descricao: "Sincronizador espelhado ultrarrápido de pastas e backup datado com restauração segura de saves (ETS2, SnowRunner, RoadCraft e Expeditions).",
+    destaques: [
+      "Sincronização espelhada multithread via motor Robocopy",
+      "Backup datado automático de saves e perfis de jogos",
+      "Cópia de segurança prévia antes de qualquer restauração"
+    ],
+    arquivoDownload: "downloads/Instalar_LigSoft_Backup_Sync_v1.0.0.exe",
     disponivel: true
   }
 ];
