@@ -69,7 +69,7 @@
     nome: "LigSoft Gerenciador de Mapas",
     versao: "v1.0.0",
     status: "R$ 4,99",
-    tamanho: "0,00 MB",
+    tamanho: "3,68 MB",
     descricao: "Alternador rápido de perfis e mods para Euro Truck Simulator 2 com lista flexível de mapas e backup local automático anti-nuvem.",
     destaques: [
       "Troca instantânea entre mapas (RBR, EAA, Rotas Brasil, Eldorado, Promods ou personalizados)",
@@ -80,4 +80,5 @@
     disponivel: true
   }
 ];
+
 
