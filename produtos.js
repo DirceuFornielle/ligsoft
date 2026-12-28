@@ -94,7 +94,21 @@
     ],
     arquivoDownload: "downloads/Instalar_LigSoft_Modo_PC_v1.0.0.exe",
     disponivel: true
+  },
+  {
+    id: "central-utilitarios",
+    sigla: "LCU",
+    nome: "LigSoft Central de Utilitários",
+    versao: "v1.0.0",
+    status: "R$ 4,99",
+    tamanho: "3,29 MB",
+    descricao: "Painel unificado para abrir toda a suíte LigSoft e organizar atalhos personalizados dos seus programas favoritos em um só lugar.",
+    destaques: [
+      "Detecção automática de todos os utilitários LigSoft instalados no Windows",
+      "Permite adicionar e salvar seus próprios atalhos de programas (.exe) em 1 clique",
+      "Interface leve, rápida e organizada por categorias de sistema e jogos"
+    ],
+    arquivoDownload: "downloads/Instalar_LigSoft_Central_Utilitarios_v1.0.0.exe",
+    disponivel: true
   }
 ];
-
-
