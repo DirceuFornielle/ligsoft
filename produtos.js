@@ -62,6 +62,22 @@
     ],
     arquivoDownload: "downloads/Instalar_LigSoft_Regua_PC_v1.0.0.exe",
     disponivel: true
+  },
+  {
+    id: "gerenciador-mapas",
+    sigla: "LGM",
+    nome: "LigSoft Gerenciador de Mapas",
+    versao: "v1.0.0",
+    status: "R$ 4,99",
+    tamanho: "0,00 MB",
+    descricao: "Alternador rápido de perfis e mods para Euro Truck Simulator 2 com lista flexível de mapas e backup local automático anti-nuvem.",
+    destaques: [
+      "Troca instantânea entre mapas (RBR, EAA, Rotas Brasil, Eldorado, Promods ou personalizados)",
+      "Backup local automático antes de abrir ETS2, SnowRunner, RoadCraft e Expeditions",
+      "Replicação de controles e configurações entre todos os perfis em 1 clique"
+    ],
+    arquivoDownload: "downloads/Instalar_LigSoft_Gerenciador_Mapas_v1.0.0.exe",
+    disponivel: true
   }
 ];
 

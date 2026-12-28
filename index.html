@@ -243,8 +243,9 @@
             <span class="dl-count">Downloads: <strong id="dl-${p.id}">0</strong></span>
           </div>
           <a class="btn" href="${p.arquivoDownload}" download onclick="registrarDownload('${p.id}')">
-            Baixar Instalador Windows
+            ${p.status === "Gratuito" ? "Baixar Instalador Windows" : "Baixar Instalador (Requer Chave)"}
           </a>
+          ${p.status !== "Gratuito" ? `<button class="btn" style="margin-top:8px;background:#1565c0;" onclick="comprarLicenca('${p.nome}', '${p.status}')">🔑 Comprar Licença (${p.status} via Pix)</button>` : ""}
         </div>
       `;
       container.appendChild(card);
@@ -261,6 +262,12 @@
       });
     }
 
+    function comprarLicenca(nomeApp, valor) {
+      const chave = document.getElementById("chave-pix").innerText;
+      navigator.clipboard.writeText(chave);
+      alert("Chave Pix copiada: " + chave + "\n\n1. Faça o Pix de " + valor + " referente ao " + nomeApp + ".\n2. Envie o comprovante e seu e-mail para " + chave + " para receber sua Chave de Ativação!");
+    }
+
     function copiarPix() {
       const chave = document.getElementById("chave-pix").innerText;
       navigator.clipboard.writeText(chave);
@@ -269,3 +276,4 @@
   </script>
 </body>
 </html>
+
