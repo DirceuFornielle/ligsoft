@@ -46,5 +46,22 @@
     ],
     arquivoDownload: "downloads/Instalar_LigSoft_Backup_Sync_v1.0.0.exe",
     disponivel: true
+  },
+  {
+    id: "regua-pc",
+    sigla: "LRP",
+    nome: "LigSoft Régua PC",
+    versao: "v1.0.0",
+    status: "Gratuito",
+    tamanho: "3,78 MB",
+    descricao: "Régua digital flutuante de precisão em pixels com captura em tempo real de FPS (via PresentMon) para telas, jogos e design.",
+    destaques: [
+      "Medição exata em pixels horizontal e vertical na tela",
+      "Monitoramento de FPS real em tempo real (DirectX / Vulkan)",
+      "Leve, transparente e sempre visível sobre qualquer janela"
+    ],
+    arquivoDownload: "downloads/Instalar_LigSoft_Regua_PC_v1.0.0.exe",
+    disponivel: true
   }
 ];
+
