@@ -85,7 +85,7 @@
     nome: "LigSoft Modo PC",
     versao: "v1.0.0",
     status: "R$ 4,99",
-    tamanho: "0,00 MB",
+    tamanho: "3,69 MB",
     descricao: "Alternador inteligente de perfis Modo Trabalhar e Modo Jogar que fecha processos em segundo plano, libera RAM e abre seus apps ou jogos em 1 clique.",
     destaques: [
       "Modo Trabalhar e Modo Jogar totalmente personalizáveis com monitor de CPU e RAM",
@@ -96,3 +96,4 @@
     disponivel: true
   }
 ];
+
